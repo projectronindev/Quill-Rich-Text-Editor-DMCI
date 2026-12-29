@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+out/
+bin/
+obj/
+
+# Generated files
+**/generated/
+
+# Logs
+*.log
+*.binlog
+pac-log*.txt
+
+# Environment files
+.env
+.env.*
+
+# IDE files
+.vs/
